@@ -1,0 +1,139 @@
+{
+  "organization_name": "Grameen Motsho O Pashusampad Foundation",
+  "website": "https://grameenmpf.com/",
+  "description": "Grameen Motsho O Pashusampad Foundation (GMPF) is a non-profit organization dedicated to poverty alleviation through integrated fish-crop-livestock-dairy development. It empowers landless poor communities, especially women, by providing microcredit, technical assistance, and scientific farming training.",
+  "services": [
+    {
+      "name": "Microcredit Program",
+      "category": "Microfinance",
+      "intent_tokens": [
+        "loan",
+        "credit",
+        "money",
+        "borrow",
+        "finance",
+        "group",
+        "village",
+        "women",
+        "entrepreneur",
+        "livelihood"
+      ],
+      "synonyms": {
+        "microcredit": ["loan", "credit", "finance", "debt"],
+        "village": ["rural", "community", "local"],
+        "women": ["female", "mother", "sister"]
+      },
+      "problem_tags": [
+        "finance",
+        "poverty",
+        "unemployment"
+      ],
+      "priority_weight": 1.5,
+      "description": "Provides microcredit loans for fisheries and livestock activities including cow purchase, fish culture, and milk marketing.",
+      "eligibility": "Landless poor, especially women, who are members of village groups.",
+      "how_to_access": "Form a village group of 5 members and apply through a GMPF field worker."
+    },
+    {
+      "name": "Fisheries Program",
+      "category": "Fisheries",
+      "intent_tokens": [
+        "fish",
+        "pond",
+        "shrimp",
+        "aquaculture",
+        "fry",
+        "hatchery",
+        "water",
+        "pisciculture",
+        "shrimp",
+        "culture"
+      ],
+      "synonyms": {
+        "fish": ["maach", "seafood", "fry"],
+        "pond": ["water", "pukur", "dighi"],
+        "shrimp": ["bagda", "chingri"]
+      },
+      "problem_tags": [
+        "agriculture",
+        "production",
+        "income"
+      ],
+      "priority_weight": 1.4,
+      "description": "Scientific fish culture and tiger shrimp farming for landless poor community members.",
+      "eligibility": "Marginal farmers and landless poor community members.",
+      "how_to_access": "Join a GMPF village group and participate in joint management fish culture."
+    },
+    {
+      "name": "Community Livestock and Dairy Development Project",
+      "category": "Livestock",
+      "intent_tokens": [
+        "cow",
+        "dairy",
+        "milk",
+        "cattle",
+        "fattening",
+        "beef",
+        "goru",
+        "insurance",
+        "heifer",
+        "grass"
+      ],
+      "synonyms": {
+        "cow": ["goru", "cattle", "bull"],
+        "dairy": ["milk", "dudgho"],
+        "fattening": ["meat", "beef"]
+      },
+      "problem_tags": [
+        "agriculture",
+        "insurance",
+        "rural_development"
+      ],
+      "priority_weight": 1.5,
+      "description": "Loans and support for livestock and dairy activities, including cattle insurance and milk marketing support.",
+      "eligibility": "Village Group Members in northern Bangladesh.",
+      "how_to_access": "Apply through GMPF branch offices in targeted northern districts."
+    },
+    {
+      "name": "Training Program",
+      "category": "Capacity Building",
+      "intent_tokens": [
+        "training",
+        "learn",
+        "skills",
+        "workshop",
+        "discipline",
+        "hygiene",
+        "management",
+        "farming",
+        "education"
+      ],
+      "synonyms": {
+        "training": ["education", "learning", "class", "workshop"],
+        "skills": ["technique", "method"]
+      },
+      "problem_tags": [
+        "education",
+        "skill_gap"
+      ],
+      "priority_weight": 1.2,
+      "description": "Market-oriented training in fisheries, livestock management, and financial discipline.",
+      "eligibility": "GMPF beneficiaries and Village Group Members.",
+      "how_to_access": "Participate in mandatory 7-day training sessions after group formation."
+    }
+  ],
+  "contact": {
+    "phone": "+880 1715 616613",
+    "email": "gmpf@grameen.org",
+    "address": "Telecom Bhaban (Level - 4), 53/1 Box Nagar, Zoo Road, Mirpur-1, Dhaka-1216, Bangladesh"
+  },
+  "locations": [
+    "Bangladesh (Northern districts, Pabna, Cox's Bazar)"
+  ],
+  "keywords": [
+    "fisheries",
+    "livestock",
+    "microcredit",
+    "integrated farming",
+    "Yunus"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+    "organization_name": "Grameen Telecom Trust",
+    "website": "https://www.gtctrust.com/",
+    "description": "Grameen Telecom Trust (GTT) is the flagship entity for implementing Social Business ideas. GTT transforms innovative concepts into replicable prototypes to achieve a world with zero poverty, zero unemployment, and zero net carbon emissions.",
+    "services": [
+        {
+            "name": "Nobin Equity Program",
+            "category": "Entrepreneurship",
+            "intent_tokens": [
+                "nobin",
+                "udyokta",
+                "equity",
+                "startup",
+                "youth",
+                "business",
+                "funding",
+                "money",
+                "unemployment",
+                "entrepreneur",
+                "mentoring"
+            ],
+            "synonyms": {
+                "equity": ["capital", "investment", "partnership", "share"],
+                "youth": ["young", "son", "daughter", "generation"],
+                "entrepreneur": ["udyokta", "founder", "owner"]
+            },
+            "problem_tags": [
+                "unemployment",
+                "poverty",
+                "startup"
+            ],
+            "priority_weight": 1.5,
+            "description": "Youth-entrepreneurship program for the children of Grameen Bank members to turn unemployment into entrepreneurship through equity investment and mentoring.",
+            "eligibility": "Children of Grameen Bank members aged 18-35 (flexible for females).",
+            "how_to_access": "Apply through the GTT screening exercises conducted at local centers."
+        },
+        {
+            "name": "Program Support & Innovation Fund",
+            "category": "Funding",
+            "intent_tokens": [
+                "innovation",
+                "fund",
+                "grant",
+                "prototype",
+                "impact",
+                "cluster",
+                "value",
+                "chain",
+                "sustainable",
+                "incubation"
+            ],
+            "synonyms": {
+                "innovation": ["creative", "new", "prototype"],
+                "fund": ["grant", "money", "investment", "support"],
+                "chain": ["network", "supply", "cluster"]
+            },
+            "problem_tags": [
+                "innovation",
+                "infrastructure",
+                "sustainability"
+            ],
+            "priority_weight": 1.4,
+            "description": "Funding and support for creating value chains and prototypes for sustainable social business initiatives.",
+            "eligibility": "Social business initiatives and innovative entrepreneurs.",
+            "how_to_access": "Apply for support or innovation funding directly through the GTT head office."
+        }
+    ],
+    "contact": {
+        "phone": "+880-2-44802073",
+        "email": "gtt@gtctrust.com",
+        "address": "Telecom Bhaban (Level 10 & 11), 53/1 Box Nagar, Zoo Road, Mirpur-1, Dhaka-1216, Bangladesh"
+    },
+    "locations": [
+        "Bangladesh (Nationwide implementation)"
+    ],
+    "keywords": [
+        "social business",
+        "Nobin Udyokta",
+        "zero poverty",
+        "Grameen",
+        "equity investment"
+    ],
+    "history": {
+        "established_year": 2010,
+        "founder": "Muhammad Yunus",
+        "legal_status": "Trust"
+    }
+}

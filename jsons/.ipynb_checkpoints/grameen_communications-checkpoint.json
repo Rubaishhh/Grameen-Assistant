@@ -1,0 +1,117 @@
+{
+    "organization_name": "Grameen Communications",
+    "website": "",
+    "description": "Grameen Communications is a leading IT solutions provider in Bangladesh, established under the leadership of Nobel Laureate Professor Dr. Muhammad Yunus. The organization provides 360-degree IT solutions to more than 256 national and international organizations, serving over 5,835+ branches (excluding Grameen Bank) of various microfinance organizations including Grameen Bank. Grameen Communications has achieved ISO 9001:2015 certification. Its mandate includes developing system solutions for microcredit operations, promoting rural development through ICT, reducing the digital divide, and providing communication services including ISDN, fiber optics, internet, intranet, and data networks in Bangladesh.",
+    "services": [
+        {
+            "name": "Software Development",
+            "category": "IT Services",
+            "description": "Customized application software development including gBanker (world's first micro banking software, now with cloud version), Social Business Monitoring System, Asset Tracking & Maintenance System, Point of Sales (POS) System, Corporate Accounting System, Solar/Biogas/ICS Management System, Human Resources Management System, Attendance Management System, Document Management System, and Health Information Management System.",
+            "eligibility": "Microfinance institutions, enterprises, and organizations",
+            "how_to_access": "Contact Grameen Communications directly; software products used by 70+ organizations worldwide including Grameen Bank, Plan Bangladesh, Grameen America, Grameen Aval (Colombia), TGMP (Turkey), ASHI (Philippines), Gonesha Foundation (Indonesia), Moris Rasik (East Timor), and CASHPOR (India)"
+        },
+        {
+            "name": "Software Implementation",
+            "category": "IT Services",
+            "description": "Extensive training and support to help clients operate software effectively through nationwide network of 426 data management centers.",
+            "eligibility": "Clients of Grameen Communications software products",
+            "how_to_access": "Implementation team of 1,300+ skilled IT professionals provides on-the-ground support; successfully implemented gBanker in 4,000+ branches of 70+ national and international MFIs"
+        },
+        {
+            "name": "Training",
+            "category": "Capacity Building",
+            "description": "ICT training to empower underprivileged and unemployed youths, including programming courses in collaboration with Edoo Inc., Japan.",
+            "eligibility": "Bangladeshi youths seeking IT skills",
+            "how_to_access": "Enroll in training programs; has provided IT training to 7,000+ Bangladeshi youths to date; pioneer of telecenter movement in Bangladesh"
+        },
+        {
+            "name": "Hardware Support",
+            "category": "IT Services",
+            "description": "Providing, installing, maintaining, and repairing all kinds of hardware peripherals (computers, printers). Includes invention of Long Back Up UPS providing 18-24 hours of uninterrupted power support.",
+            "eligibility": "Organizations within Grameen Group including Grameen Bank and Grameen Shakti",
+            "how_to_access": "On-call/on-demand fast support services through dedicated team of 30 IT professionals; own toner cartridge remanufacturing unit"
+        },
+        {
+            "name": "Network Operation",
+            "category": "Telecommunications",
+            "description": "ISP services, fiber optics, internet, intranet, data network, and advanced information technology services.",
+            "eligibility": "Educational institutions, research institutions, social organizations, government agencies",
+            "how_to_access": "Service available through Grameen Communications network"
+        },
+        {
+            "name": "Multi Cloud Services",
+            "category": "Cloud Computing",
+            "description": "IaaS (Infrastructure as a Service), PaaS (Platform as a Service), and SaaS (Software as a Service) cloud solutions.",
+            "eligibility": "Organizations and enterprises",
+            "how_to_access": "Contact Grameen Communications for cloud service deployment"
+        },
+        {
+            "name": "Cyber Security",
+            "category": "Security",
+            "description": "Cybersecurity services to protect digital assets and infrastructure.",
+            "eligibility": "Organizations and enterprises",
+            "how_to_access": "Contact Grameen Communications for security assessments and solutions"
+        },
+        {
+            "name": "System Infrastructure",
+            "category": "IT Infrastructure",
+            "description": "System infrastructure setup and management including separate development network environment isolated from Internet-connected network to prevent virus attacks and intrusion.",
+            "eligibility": "Organizations and enterprises",
+            "how_to_access": "Consult with Grameen Communications for infrastructure planning and deployment"
+        }
+    ],
+    "programs": [
+        {
+            "name": "gBanker Micro Banking Software Program",
+            "description": "World's first micro banking software developed by Grameen Communications, now with cloud version. Currently used in more than 5,000 branches of 135 MFIs including Grameen Bank, making microcredit operations more effective and efficient."
+        },
+        {
+            "name": "Telecenter Movement Program",
+            "description": "Pioneer telecenter model that exposed Bangladesh to ICT. The telecenters provided ICT training to millions of youths, helping them find livelihoods through acquired skills. The model was rapidly replicated throughout the country."
+        },
+        {
+            "name": "Programming Training Collaboration with Edoo Inc., Japan",
+            "description": "Affordable programming training course for Bangladeshi youths in collaboration with Edoo Inc., Japan."
+        }
+    ],
+    "contact": {
+        "phone": "+88 02 44 80 20 81",
+        "email": "gc@grameen.org",
+        "address": "Telecom Bhaban (Level - 7), 53/1 Box Nagar, Zoo Road, Mirpur, Dhaka-1216, Bangladesh"
+    },
+    "locations": [
+        "Bangladesh (nationwide presence with 426 data management centers)"
+    ],
+    "keywords": [
+        "IT solutions",
+        "software development",
+        "micro banking software",
+        "gBanker",
+        "cloud services",
+        "IaaS",
+        "PaaS",
+        "SaaS",
+        "cyber security",
+        "network operation",
+        "ISP",
+        "ICT training",
+        "telecenter",
+        "digital divide",
+        "rural development",
+        "Grameen Bank",
+        "Muhammad Yunus",
+        "ISO 9001:2015"
+    ],
+    "history": {
+        "established_year": 1997,
+        "founder": "Muhammad Yunus",
+        "founding_context": "IT solutions and software services",
+        "evolution": "Digitalizing microfinance systems",
+        "key_milestones": [
+            "Pioneer in rural ICT",
+            "Development of microfinance software systems"
+        ],
+        "ownership_structure": "Non-profit",
+        "legal_status": "Social Enterprise"
+    }
+}

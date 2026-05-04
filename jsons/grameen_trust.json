@@ -1,0 +1,146 @@
+{
+    "organization_name": "Grameen Trust",
+    "website": "https://grameentrust.org/",
+    "description": "Grameen Trust (GT) was set up by Nobel Laureate Professor Muhammad Yunus in 1989. It is a non-profit global hub dedicated to the replication of the Grameen Bank approach. GT implements poverty-focused microfinance and social business projects worldwide, providing training, technical assistance, and equity support.",
+    "services": [
+        {
+            "name": "Training and Technical Assistance",
+            "category": "Capacity Building",
+            "intent_tokens": [
+                "training",
+                "learn",
+                "methodology",
+                "workshop",
+                "consultancy",
+                "coaching",
+                "expert",
+                "teaching",
+                "mfi"
+            ],
+            "synonyms": {
+                "training": ["education", "workshop", "coaching", "learning"],
+                "technical assistance": ["expert advice", "advisory", "support"],
+                "assistance": ["help", "mentorship", "guidance"]
+            },
+            "problem_tags": [
+                "skill_gap",
+                "education",
+                "expertise"
+            ],
+            "priority_weight": 1.4,
+            "description": "Provides specialized training and technical assistance to international microfinance organizations and social businesses to replicate the Grameen Bank model.",
+            "eligibility": "Global microfinance organizations and social business startups.",
+            "how_to_access": "Contact Grameen Trust via email or phone for partnership inquiries."
+        },
+        {
+            "name": "Grameen Replication Support",
+            "category": "Microfinance",
+            "intent_tokens": [
+                "replication",
+                "scale",
+                "global",
+                "setup",
+                "microcredit",
+                "bank",
+                "model",
+                "international",
+                "finance",
+                "network"
+            ],
+            "synonyms": {
+                "replication": ["duplication", "scaling", "copying", "adapting"],
+                "microfinance": ["microcredit", "small-loan", "banking"],
+                "support": ["funding", "backing", "setup"]
+            },
+            "problem_tags": [
+                "finance",
+                "poverty",
+                "scaling"
+            ],
+            "priority_weight": 1.5,
+            "description": "Supports the worldwide replication of the Grameen Bank microcredit approach through capacity building and financial backing.",
+            "eligibility": "Organizations intending to implement Grameen-style microcredit programs.",
+            "how_to_access": "Apply through the Grameen Trust replication department; 150+ programs in 43 countries to date."
+        },
+        {
+            "name": "Social Business Equity Support",
+            "category": "Social Business",
+            "intent_tokens": [
+                "equity",
+                "capital",
+                "startup",
+                "funding",
+                "entrepreneur",
+                "money",
+                "stake",
+                "investment",
+                "youth",
+                "venture"
+            ],
+            "synonyms": {
+                "equity": ["capital", "shares", "investment", "money"],
+                "entrepreneur": ["owner", "founder", "startup", "udyokta"],
+                "support": ["funding", "mentoring", "finance"]
+            },
+            "problem_tags": [
+                "unemployment",
+                "startup",
+                "finance"
+            ],
+            "priority_weight": 1.5,
+            "description": "Provides vital equity capital to new entrepreneurs to solve unemployment through the social business model.",
+            "eligibility": "Entrepreneurs with viable social business proposals.",
+            "how_to_access": "Submit a formal social business proposal to the Grameen Trust equity fund."
+        },
+        {
+            "name": "Direct Implementation Projects",
+            "category": "Project Implementation",
+            "intent_tokens": [
+                "project",
+                "implementation",
+                "field",
+                "operation",
+                "execution",
+                "setup",
+                "direct",
+                "poverty",
+                "management"
+            ],
+            "synonyms": {
+                "implementation": ["execution", "delivery", "doing"],
+                "projects": ["initiatives", "field-work", "venture"]
+            },
+            "problem_tags": [
+                "poverty",
+                "infrastructure",
+                "instability"
+            ],
+            "priority_weight": 1.3,
+            "description": "Directly manages and executes field-based microfinance and social business projects in high-need regions globally.",
+            "eligibility": "Communities requiring hands-on poverty eradication setups.",
+            "how_to_access": "Request direct intervention or partner with GT for localized project management."
+        }
+    ],
+    "contact": {
+        "phone": "+880-73-41002693",
+        "email": "md@grameentrust.org",
+        "address": "Telecom Bhaban (Level 3), 53/1 Box Nagar, Zoo Road, Mirpur-1, Dhaka-1216, Bangladesh"
+    },
+    "locations": [
+        "Bangladesh (Head Office)",
+        "International (Active in 43 countries)"
+    ],
+    "keywords": [
+        "microfinance",
+        "replication",
+        "Yunus",
+        "social business",
+        "poverty",
+        "global training"
+    ],
+    "history": {
+        "established_year": 1989,
+        "founder": "Muhammad Yunus",
+        "legal_status": "Non-profit NGO / Trust"
+    }
+}

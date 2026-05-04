@@ -1,0 +1,98 @@
+{
+  "organization_name": "Grameen Fabrics and Fashions Ltd.",
+  "website": "https://www.grameenfashions.com.bd/",
+  "description": "Grameen Fabrics and Fashions Ltd. (GFFL) is a social business operating an environmentally and worker-friendly composite knitwear factory. It focuses on large-scale garment manufacturing and high-quality protective apparel using state-of-the-art machinery while adhering to non-dividend social business principles.",
+  "services": [
+    {
+      "name": "Composite Knitwear Manufacturing",
+      "category": "Textile Manufacturing",
+      "intent_tokens": [
+        "garments",
+        "knitwear",
+        "export",
+        "clothing",
+        "factory",
+        "rmg",
+        "manufacturing",
+        "bulk",
+        "order",
+        "sewing",
+        "knitting"
+      ],
+      "synonyms": {
+        "manufacturing": ["production", "factory", "making"],
+        "garments": ["apparel", "clothes", "outfits"],
+        "knitwear": ["hosiery", "sweaters", "jersey"]
+      },
+      "problem_tags": [
+        "pollution",
+        "ethics",
+        "manufacturing"
+      ],
+      "priority_weight": 1.4,
+      "description": "Large-scale manufacturing of composite knitwear and ready-made garments for international export markets.",
+      "eligibility": "International buyers, brands, and garment industries.",
+      "how_to_access": "Contact head office for B2B partnerships and bulk production orders."
+    },
+    {
+      "name": "Protective Clothing Production",
+      "category": "Textile Manufacturing",
+      "intent_tokens": [
+        "ppe",
+        "mask",
+        "gown",
+        "medical",
+        "protective",
+        "safety",
+        "surgical",
+        "hospital",
+        "coverall",
+        "infection",
+        "gear"
+      ],
+      "synonyms": {
+        "ppe": ["safety gear", "protective apparel", "medical wear"],
+        "mask": ["face cover", "surgical mask", "n95"],
+        "infection": ["hygiene", "sanitary", "virus protection"]
+      },
+      "problem_tags": [
+        "safety",
+        "health",
+        "hazards"
+      ],
+      "priority_weight": 1.5,
+      "description": "Production of high-quality PPE, including face masks, surgical gowns, and industrial protective coveralls for healthcare and construction sectors.",
+      "eligibility": "Healthcare institutions, industrial clients, and construction firms.",
+      "how_to_access": "Contact GFFL for custom private label or brand-name protective apparel orders."
+    }
+  ],
+  "programs": [],
+  "history": {
+    "established_year": 2008,
+    "founder": "Professor Muhammad Yunus & Md. Ashraful Hassan",
+    "key_milestones": [
+      "Established under Bangladesh Company Act 1994",
+      "Factory setup in Gazipur Social Business Industrial Park",
+      "2020: Pivot to large-scale PPE production during COVID-19"
+    ],
+    "legal_status": "Social Business (Non-dividend company)"
+  },
+  "contact": {
+    "head_office": {
+      "phone": "+880-2-48033459",
+      "email": "gffl@grameenfashion.com",
+      "address": "Telecom Bhaban (Level-4), 53/1 Box Nagar, Zoo Road, Mirpur-1, Dhaka-1216, Bangladesh"
+    }
+  },
+  "locations": [
+    "Bangladesh (Head Office: Dhaka; Factory: Gazipur)"
+  ],
+  "keywords": [
+    "textile",
+    "PPE",
+    "Grameen",
+    "social business",
+    "garments",
+    "export"
+  ]
+}

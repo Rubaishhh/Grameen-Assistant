@@ -1,0 +1,159 @@
+{
+  "organization_name": "Grameen Health Care Services Ltd.",
+  "website": "https://grameenhealthcareservices.org/",
+  "description": "Grameen Health Care Services Ltd. (GHS) is a social business enterprise established in 2006 under the leadership of Nobel Laureate Professor Muhammad Yunus. It operates as a non-dividend company using a cross-subsidy model to provide affordable secondary and tertiary eye care to low-income and rural populations in Bangladesh.",
+  "services": [
+    {
+      "name": "OPD Services (Secondary Eye Hospitals)",
+      "category": "Healthcare",
+      "intent_tokens": [
+        "eye",
+        "doctor",
+        "checkup",
+        "consultation",
+        "glaucoma",
+        "retina",
+        "diabetes",
+        "vision",
+        "specialist",
+        "screening"
+      ],
+      "synonyms": {
+        "opd": ["clinic", "visit", "consultation", "outdoor"],
+        "eye": ["sight", "vision", "chokh"],
+        "doctor": ["specialist", "physician", "ophthalmologist"]
+      },
+      "problem_tags": [
+        "health",
+        "vision",
+        "diabetes"
+      ],
+      "priority_weight": 1.4,
+      "description": "Outpatient department services including specialized eye consultations, glaucoma screening, and diabetic retina checkups.",
+      "eligibility": "General population, focused on low-income rural communities.",
+      "how_to_access": "Visit secondary eye hospitals in Bogura, Barishal, Thakurgaon, Satkhira, or Rajshahi."
+    },
+    {
+      "name": "Eye Surgery",
+      "category": "Healthcare",
+      "intent_tokens": [
+        "surgery",
+        "operation",
+        "cataract",
+        "phaco",
+        "sics",
+        "affordable",
+        "cheap",
+        "blind",
+        "restoration"
+      ],
+      "synonyms": {
+        "surgery": ["operation", "cutting", "procedure"],
+        "cataract": ["lens", "cloudy", "white-eye"],
+        "affordable": ["cheap", "subsidized", "low-cost"]
+      },
+      "problem_tags": [
+        "blindness",
+        "surgery",
+        "health"
+      ],
+      "priority_weight": 1.5,
+      "description": "Affordable cataract surgeries (Phaco/SICS) and minor eye procedures to prevent blindness.",
+      "eligibility": "Patients requiring eye surgery, especially those with cataracts.",
+      "how_to_access": "Visit secondary hospitals or attend rural outreach eye camps."
+    },
+    {
+      "name": "Primary Eye Care / Vision Center",
+      "category": "Healthcare",
+      "intent_tokens": [
+        "village",
+        "glasses",
+        "spectacles",
+        "telemedicine",
+        "online",
+        "video",
+        "local",
+        "checkup",
+        "refraction"
+      ],
+      "synonyms": {
+        "glasses": ["choshma", "spectacles", "frames", "lens"],
+        "telemedicine": ["online", "video-call", "remote"],
+        "village": ["rural", "local", "community"]
+      },
+      "problem_tags": [
+        "vision",
+        "rural_access"
+      ],
+      "priority_weight": 1.5,
+      "description": "Primary eye care and prescription glasses via telemedicine hubs connecting remote patients with city-based doctors.",
+      "eligibility": "Remote or rural patients lacking local eye specialists.",
+      "how_to_access": "Visit any of the 20 local Vision Centers nationwide."
+    },
+    {
+      "name": "Outreach Program",
+      "category": "Healthcare",
+      "intent_tokens": [
+        "camp",
+        "free",
+        "outreach",
+        "mobile",
+        "school",
+        "industrial",
+        "screening",
+        "checkup"
+      ],
+      "synonyms": {
+        "camp": ["mobile-clinic", "field-visit", "event"],
+        "free": ["no-cost", "charity", "gift"]
+      },
+      "problem_tags": [
+        "awareness",
+        "health",
+        "rural"
+      ],
+      "priority_weight": 1.3,
+      "description": "Community eye camps, school screenings, and industrial checkups to reach underserved populations.",
+      "eligibility": "Rural communities, students, and factory workers.",
+      "how_to_access": "Attend local mobile camps announced in the community."
+    },
+    {
+      "name": "Support Services",
+      "category": "Healthcare",
+      "intent_tokens": [
+        "pharmacy",
+        "medicine",
+        "optical",
+        "lens",
+        "shop",
+        "canteen",
+        "food"
+      ],
+      "synonyms": {
+        "pharmacy": ["medicine-shop", "dispensary", "drugstore"],
+        "optical": ["glass-shop", "lens-lab"]
+      },
+      "problem_tags": [
+        "medicine",
+        "logistics"
+      ],
+      "priority_weight": 1.1,
+      "description": "In-house optical shops, lens labs, pharmacies, and cafeterias within the hospital premises.",
+      "eligibility": "All patients and visitors.",
+      "how_to_access": "Available directly at all secondary eye hospital locations."
+    }
+  ],
+  "contact": {
+    "phone": "+88 01712-599434",
+    "email": "info@grameenhealthcareservices.org",
+    "address": "Telecom Bhaban (9th Floor), 53/1 Box Nagar, Mirpur-1, Dhaka-1216, Bangladesh"
+  },
+  "keywords": [
+    "eye",
+    "cataract",
+    "vision",
+    "telemedicine",
+    "social business",
+    "Yunus"
+  ]
+}

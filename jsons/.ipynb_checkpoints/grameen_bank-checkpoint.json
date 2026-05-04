@@ -1,0 +1,117 @@
+{
+  "organization_name": "Grameen Bank",
+  "website": "https://grameenbank.org.bd/",
+  "description": "Grameen Bank is a microfinance institution founded by Nobel Laureate Prof. Muhammad Yunus. It provides collateral-free financial services to the poor, aiming to alleviate poverty and empower communities, especially women. As of February 2026, it has disbursed $41.77 billion to 10.86 million borrowers, 97% of whom are women.",
+  "services": [
+    {
+      "name": "Basic Loan",
+      "category": "Microcredit",
+      "description": "Startup loan for new group members to begin income-generating activities.",
+      "eligibility": "New group members",
+      "how_to_access": "Apply through local Grameen Bank field office or center meeting"
+    },
+    {
+      "name": "Microenterprise Loan",
+      "category": "Microcredit",
+      "description": "Large loan for fast-moving members for special investments.",
+      "eligibility": "Members with minimum one year of membership",
+      "how_to_access": "Request through group center; approval depends on member's capacity and business nature/size"
+    },
+    {
+      "name": "Crop Loan",
+      "category": "Agriculture",
+      "description": "Short-term loan for seasonal farming investments.",
+      "eligibility": "Existing members",
+      "how_to_access": "Request through group center; repayable within the term"
+    },
+    {
+      "name": "Livestock Loan",
+      "category": "Agriculture",
+      "description": "Loan for purchasing and fattening cattle. Includes animal insurance covering 50% of loan in case of cattle death.",
+      "eligibility": "Existing members",
+      "how_to_access": "Request through group center; maximum loan BDT 40,000; tenure 9 months (39 weeks)"
+    },
+    {
+      "name": "Bridge Loan",
+      "category": "Microcredit",
+      "description": "Short-term loan based on member's deposits for business urgency or needs.",
+      "eligibility": "Members with sufficient deposits",
+      "how_to_access": "Apply at any time; tenure 3-9 months; repayable in one shot"
+    },
+    {
+      "name": "Young Entrepreneur Loan",
+      "category": "Entrepreneurship",
+      "description": "Loan for educated, enterprising children of members to create self-employment.",
+      "eligibility": "Children of members who have completed studies; must have business experience",
+      "how_to_access": "Submit project proposal; tenure usually 2 years; motto: 'We are not job seekers, we are employers'"
+    },
+    {
+      "name": "Special Loan",
+      "category": "Microcredit",
+      "description": "New loan product based on member's sufficient deposits (excluding personal and life insurance savings).",
+      "eligibility": "Members with sufficient deposits",
+      "how_to_access": "Apply through group center; maximum loan equals deposit amount; monthly repayment"
+    },
+    {
+      "name": "Housing Loan",
+      "category": "Housing",
+      "description": "Loan for constructing simple tin roof houses.",
+      "eligibility": "Existing members",
+      "how_to_access": "Apply through group center; maximum BDT 60,000; tenure up to 5 years; weekly repayment"
+    },
+    {
+      "name": "Higher Education Loan",
+      "category": "Education",
+      "description": "Loan for children of members to pursue higher education including Honors, Masters, nursing, and professional degrees.",
+      "eligibility": "Members with minimum one year membership; children admitted to public universities, agricultural, engineering, medical universities, or Grameen Caledonian College of Nursing",
+      "how_to_access": "Apply through group center; covers admission, tuition, hostel/mess; no repayment during study; 5% service charge; monthly installments start one year after education completion"
+    },
+    {
+      "name": "Struggling (Beggar) Member Loan",
+      "category": "Social Program",
+      "description": "Interest-free loan to help beggars transition to dignified livelihoods without requiring cessation of begging.",
+      "eligibility": "Beggars including disabled, blind, handicapped, sick elderly",
+      "how_to_access": "Apply through local branch; interest-free; automatically insured without premium"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Struggling Members Program",
+      "description": "Support program for beggars to build financial capacity through interest-free loans. As of February 2026, 21,258 members have given up begging and become self-sufficient."
+    },
+    {
+      "name": "Scholarship Program",
+      "description": "Scholarships for children of borrower members to ensure education continuity."
+    },
+    {
+      "name": "Disaster Management Program",
+      "description": "Program to support members during natural disasters."
+    },
+    {
+      "name": "Tree Plantation Program",
+      "description": "Environmental program encouraging members to plant seedlings and protect the environment."
+    },
+    {
+      "name": "Loan Insurance Program",
+      "description": "Automatic loan insurance covering outstanding loans in case of borrower death without premium."
+    }
+  ],
+  "contact": {
+    "phone": "+88 02 58055628, +88 02 58055652, +88 02 48033770",
+    "email": "md.secretariat@grameenbank.org.bd, g_iprog@grameenbank.org.bd",
+    "address": "Grameen Bank, Head Office Mirpur-2, Dhaka-1216 Bangladesh"
+  },
+  "locations": ["Bangladesh (nationwide presence in 81,678 villages, 94% of total villages)"],
+  "keywords": [
+    "microfinance",
+    "loan",
+    "poverty alleviation",
+    "women empowerment",
+    "collateral-free",
+    "Nobel Peace Prize",
+    "Muhammad Yunus",
+    "microcredit",
+    "rural banking",
+    "social business"
+  ]
+}

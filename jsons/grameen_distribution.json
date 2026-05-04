@@ -1,0 +1,65 @@
+{
+  "organization_name": "Grameen Distribution Ltd.",
+  "website": "https://grameendistribution.com/",
+  "description": "Grameen Distribution Ltd. (GDL) is a social business within the Grameen family. Established in 2009, it specializes in the manufacturing and distribution of mobile phones and consumer electronics, focusing on social responsibility and rural digital connectivity.",
+  "services": [
+    {
+      "name": "Mobile Phone Distribution",
+      "category": "Distribution",
+      "intent_tokens": [
+        "mobile",
+        "phone",
+        "nokia",
+        "smartphone",
+        "handset",
+        "gadget",
+        "wholesale",
+        "retail",
+        "buy",
+        "sell",
+        "distribution",
+        "connectivity"
+      ],
+      "synonyms": {
+        "distribution": ["supply", "delivery", "wholesale", "logistics"],
+        "mobile phone": ["cellphone", "handset", "device", "smartphone"],
+        "partnership": ["dealer", "agent", "retailer", "showroom"]
+      },
+      "problem_tags": [
+        "technology",
+        "connectivity",
+        "retail"
+      ],
+      "priority_weight": 1.4,
+      "description": "Distribution of mobile devices and electronics, featuring an exclusive partnership with Nokia to provide high-quality handsets nationwide.",
+      "eligibility": "Retailers, dealers, and general consumers in Bangladesh.",
+      "how_to_access": "Contact GDL head office for dealership inquiries or purchase via authorized retail partners."
+    }
+  ],
+  "programs": [],
+  "history": {
+    "established_year": 2009,
+    "founder": "Muhammad Yunus / Grameen Family",
+    "key_milestones": [
+      "2009: Entered mobile distribution market",
+      "2010: Transitioned to Social Business model",
+      "Exclusive partnership established with Nokia"
+    ],
+    "legal_status": "Limited Company (Social Business)"
+  },
+  "contact": {
+    "phone": "+88 02 44802090",
+    "email": "info@grameendistribution.com",
+    "address": "Telecom Bhaban (Level - 4), 53/1, Box Nagar, Zoo Road, Mirpur-1, Dhaka-1216, Bangladesh"
+  },
+  "locations": [
+    "Bangladesh (Nationwide distribution network)"
+  ],
+  "keywords": [
+    "mobile",
+    "Nokia",
+    "distribution",
+    "social business",
+    "Grameen"
+  ]
+}

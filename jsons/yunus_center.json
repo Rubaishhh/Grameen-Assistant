@@ -1,0 +1,141 @@
+{
+  "organization_name": "Yunus Centre",
+  "website": "https://www.muhammadyunus.org/",
+  "description": "The Yunus Centre is the global hub for social business, established as the one-stop resource centre for all Grameen social business related activities globally. It maintains the spirit of the social business movement through events, publications, and global networking.",
+  "services": [
+    {
+      "name": "Social Business Resource Centre",
+      "category": "Consulting & Support",
+      "intent_tokens": [
+        "social",
+        "business",
+        "consulting",
+        "principles",
+        "support",
+        "validation",
+        "goals",
+        "mentorship",
+        "start",
+        "guidance",
+        "non-dividend"
+      ],
+      "synonyms": {
+        "resource": ["hub", "knowledge", "advisory"],
+        "principles": ["rules", "framework", "philosophy"],
+        "mentorship": ["guidance", "help", "coaching"]
+      },
+      "problem_tags": [
+        "business_model",
+        "expertise",
+        "sustainability"
+      ],
+      "priority_weight": 1.5,
+      "description": "Resource centre for existing and potential social businesses, providing guidance on non-dividend business models and social goal alignment.",
+      "eligibility": "Entrepreneurs and social businesses worldwide.",
+      "how_to_access": "Contact the Yunus Centre directly for advisory support."
+    },
+    {
+      "name": "Poverty-Free World Campaign Coordination",
+      "category": "Advocacy & Campaign",
+      "intent_tokens": [
+        "poverty",
+        "world",
+        "campaign",
+        "sdgs",
+        "advocacy",
+        "global",
+        "zero",
+        "activism",
+        "museum",
+        "partnership"
+      ],
+      "synonyms": {
+        "campaign": ["movement", "drive", "effort"],
+        "poverty": ["poor", "hardship", "inequality"],
+        "global": ["world", "international"]
+      },
+      "problem_tags": [
+        "poverty",
+        "inequality",
+        "sdgs"
+      ],
+      "priority_weight": 1.4,
+      "description": "Coordination of the global campaign to end poverty by 2030, aligned with the UN Sustainable Development Goals.",
+      "eligibility": "Global partner organizations and advocates.",
+      "how_to_access": "Join the movement through the Yunus Centre website or partner networks."
+    },
+    {
+      "name": "Academic Program Development",
+      "category": "Education",
+      "intent_tokens": [
+        "academic",
+        "curriculum",
+        "university",
+        "partnership",
+        "research",
+        "ysbc",
+        "teaching",
+        "education",
+        "collaboration"
+      ],
+      "synonyms": {
+        "academic": ["scholarly", "university", "college"],
+        "curriculum": ["syllabus", "study", "course"],
+        "research": ["study", "investigation"]
+      },
+      "problem_tags": [
+        "education",
+        "skill_gap"
+      ],
+      "priority_weight": 1.3,
+      "description": "Development of social business curricula and the establishment of Yunus Social Business Centres (YSBC) in universities worldwide.",
+      "eligibility": "Higher education and academic institutions.",
+      "how_to_access": "Academic leaders can propose a collaboration for curriculum design or YSBC establishment."
+    },
+    {
+      "name": "Research & Publications",
+      "category": "Research",
+      "intent_tokens": [
+        "research",
+        "publication",
+        "article",
+        "paper",
+        "media",
+        "leadership",
+        "case",
+        "study",
+        "impact"
+      ],
+      "synonyms": {
+        "research": ["data", "study", "analysis"],
+        "publication": ["book", "article", "journal", "media"]
+      },
+      "problem_tags": [
+        "research",
+        "data",
+        "literacy"
+      ],
+      "priority_weight": 1.2,
+      "description": "Dissemination of social business research, thought leadership articles, and case studies on poverty eradication.",
+      "eligibility": "Open to researchers, students, and the general public.",
+      "how_to_access": "Access free publications via the digital library on the official website."
+    }
+  ],
+  "contact": {
+    "phone": "+88 02 9023010",
+    "email": "info@yunuscentre.org",
+    "address": "Grameen Bank Bhaban, Mirpur 2, Dhaka 1216, Bangladesh"
+  },
+  "keywords": [
+    "social business",
+    "zero poverty",
+    "Muhammad Yunus",
+    "SDGs",
+    "YSBC"
+  ],
+  "history": {
+    "established_year": 2008,
+    "founder": "Muhammad Yunus",
+    "legal_status": "Non-profit Resource Centre"
+  }
+}

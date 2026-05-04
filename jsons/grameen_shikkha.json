@@ -1,0 +1,172 @@
+{
+  "organization_name": "Grameen Shikkha",
+  "website": "https://www.grameenshikkha.com/",
+  "description": "Grameen Shikkha was established in 1997 by Nobel Laureate Professor Muhammad Yunus. As a not-for-profit ISO 9001:2015 certified organization, it aims to empower the poor through education, scholarships, and market-oriented vocational training.",
+  "services": [
+    {
+      "name": "Scholarship Management Program",
+      "category": "Education",
+      "intent_tokens": [
+        "scholarship",
+        "money",
+        "stipend",
+        "student",
+        "school",
+        "college",
+        "university",
+        "poor",
+        "fees",
+        "degree",
+        "merit"
+      ],
+      "synonyms": {
+        "scholarship": ["grant", "stipend", "help", "fund"],
+        "student": ["learner", "pupil", "child"],
+        "university": ["college", "higher-education", "honors"]
+      },
+      "problem_tags": [
+        "education",
+        "finance",
+        "dropout"
+      ],
+      "priority_weight": 1.5,
+      "description": "Financial assistance to ensure school and higher education for poor meritorious students, with a focus on rural girls.",
+      "eligibility": "Meritorious students from poor rural families.",
+      "how_to_access": "Selection based on sponsor criteria. Individuals can sponsor students via investment deposits."
+    },
+    {
+      "name": "Vocational Training Program",
+      "category": "Education",
+      "intent_tokens": [
+        "training",
+        "skills",
+        "job",
+        "work",
+        "sewing",
+        "electric",
+        "computer",
+        "repair",
+        "mechanic",
+        "trade",
+        "technical"
+      ],
+      "synonyms": {
+        "training": ["learning", "course", "class", "apprenticeship"],
+        "job": ["employment", "work", "earning", "career"],
+        "mechanic": ["repair", "fix", "technician"]
+      },
+      "problem_tags": [
+        "unemployment",
+        "skills",
+        "youth"
+      ],
+      "priority_weight": 1.5,
+      "description": "Market-oriented vocational training including sewing, computer apps, electrical wiring, and auto-mechanics for gainful employment.",
+      "eligibility": "Poor youth from rural areas and urban slums.",
+      "how_to_access": "Apply to Grameen Shikkha Vocational Training Centers in Savar."
+    },
+    {
+      "name": "Non-formal Primary School Program",
+      "category": "Education",
+      "intent_tokens": [
+        "school",
+        "education",
+        "child",
+        "poor",
+        "basic",
+        "learning",
+        "literacy",
+        "dropout",
+        "alternative"
+      ],
+      "synonyms": {
+        "school": ["learning-center", "classroom"],
+        "child": ["kid", "boy", "girl"],
+        "literacy": ["reading", "writing"]
+      },
+      "problem_tags": [
+        "illiteracy",
+        "poverty",
+        "education"
+      ],
+      "priority_weight": 1.3,
+      "description": "Primary education for children who cannot access formal government schooling systems.",
+      "eligibility": "Disadvantaged and marginalized children.",
+      "how_to_access": "Contact Grameen Shikkha head office for local center locations."
+    },
+    {
+      "name": "Pre-school Program",
+      "category": "Education",
+      "intent_tokens": [
+        "preschool",
+        "nursery",
+        "kindergarten",
+        "child",
+        "early",
+        "learning",
+        "play",
+        "foundation",
+        "ready"
+      ],
+      "synonyms": {
+        "preschool": ["nursery", "kg", "playgroup"],
+        "child": ["kid", "toddler"]
+      },
+      "problem_tags": [
+        "childhood",
+        "education"
+      ],
+      "priority_weight": 1.2,
+      "description": "Early childhood education preparing 5-year-old children for formal Grade-1 primary school.",
+      "eligibility": "Children aged 5 and above in target sub-districts.",
+      "how_to_access": "Enroll at Grameen pre-schools in operational rural areas."
+    },
+    {
+      "name": "Early Childhood Development (ECD)",
+      "category": "Education",
+      "intent_tokens": [
+        "parenting",
+        "care",
+        "baby",
+        "infant",
+        "growth",
+        "mother",
+        "training",
+        "health",
+        "nurture"
+      ],
+      "synonyms": {
+        "parenting": ["caregiving", "motherhood"],
+        "baby": ["infant", "toddler", "newborn"],
+        "growth": ["development", "well-being"]
+      },
+      "problem_tags": [
+        "health",
+        "parenting",
+        "childhood"
+      ],
+      "priority_weight": 1.2,
+      "description": "Comprehensive care and parenting training for child development from conception to age 5.",
+      "eligibility": "Parents, caregivers, and children under age 5.",
+      "how_to_access": "Participate in local workshops and advocacy sessions."
+    }
+  ],
+  "contact": {
+    "phone": "880-2-44802058",
+    "email": "nurjahan-gs@grameen.com",
+    "address": "Telecom Bhaban (Level 4), Zoo Road, Mirpur-1, Dhaka-1216, Bangladesh"
+  },
+  "history": {
+    "established_year": 1997,
+    "founder": "Professor Muhammad Yunus",
+    "legal_status": "NGO / Not-for-profit Company"
+  },
+  "keywords": [
+    "education",
+    "vocational",
+    "scholarship",
+    "skills",
+    "poverty alleviation",
+    "Yunus"
+  ]
+}

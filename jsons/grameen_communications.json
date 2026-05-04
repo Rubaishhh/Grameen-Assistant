@@ -1,0 +1,204 @@
+{
+    "organization_name": "Grameen Communications",
+    "website": "https://grameencommunications.org/",
+    "description": "Grameen Communications is a leading IT solutions provider in Bangladesh, established by Nobel Laureate Professor Muhammad Yunus. It provides 360-degree IT solutions, including the world-first micro-banking software gBanker, to hundreds of organizations globally while promoting rural development through ICT.",
+    "services": [
+        {
+            "name": "Software Development",
+            "category": "IT Services",
+            "intent_tokens": [
+                "software",
+                "app",
+                "banking",
+                "mfi",
+                "microfinance",
+                "gbanker",
+                "cloud",
+                "pos",
+                "hrms",
+                "accounting",
+                "digital"
+            ],
+            "synonyms": {
+                "software": ["program", "application", "system", "tool"],
+                "banking": ["finance", "loan", "credit", "money"],
+                "digital": ["online", "web", "automated"]
+            },
+            "problem_tags": [
+                "automation",
+                "finance",
+                "management"
+            ],
+            "priority_weight": 1.5,
+            "description": "Customized application software development including gBanker, Social Business Monitoring, POS, and Health Information Management Systems.",
+            "eligibility": "Microfinance institutions, enterprises, and organizations",
+            "how_to_access": "Contact Grameen Communications directly for B2B solutions."
+        },
+        {
+            "name": "Software Implementation",
+            "category": "IT Services",
+            "intent_tokens": [
+                "setup",
+                "install",
+                "training",
+                "support",
+                "help",
+                "deployment",
+                "integration",
+                "migration"
+            ],
+            "synonyms": {
+                "setup": ["install", "implementation", "start"],
+                "support": ["help", "fix", "assistance", "service"],
+                "training": ["teaching", "coaching", "guide"]
+            },
+            "problem_tags": [
+                "deployment",
+                "it_literacy",
+                "support"
+            ],
+            "priority_weight": 1.3,
+            "description": "Extensive training and support to help clients operate software effectively through a nationwide network of 426 data centers.",
+            "eligibility": "Clients of Grameen Communications software products",
+            "how_to_access": "On-ground support provided by a team of 1,300+ IT professionals."
+        },
+        {
+            "name": "ICT Training",
+            "category": "Capacity Building",
+            "intent_tokens": [
+                "training",
+                "learn",
+                "computer",
+                "coding",
+                "programming",
+                "youth",
+                "skills",
+                "job",
+                "class",
+                "bootcamp"
+            ],
+            "synonyms": {
+                "training": ["course", "education", "lesson", "study"],
+                "job": ["career", "work", "earning", "employment"],
+                "coding": ["programming", "developer", "software"]
+            },
+            "problem_tags": [
+                "unemployment",
+                "education",
+                "digital_divide"
+            ],
+            "priority_weight": 1.6,
+            "description": "ICT training to empower underprivileged and unemployed youths, including programming courses in collaboration with Edoo Inc., Japan.",
+            "eligibility": "Bangladeshi youths seeking IT skills",
+            "how_to_access": "Enroll in training programs at local centers."
+        },
+        {
+            "name": "Hardware Support",
+            "category": "IT Services",
+            "intent_tokens": [
+                "hardware",
+                "computer",
+                "repair",
+                "fix",
+                "printer",
+                "ups",
+                "maintenance",
+                "peripherals",
+                "power"
+            ],
+            "synonyms": {
+                "repair": ["fix", "service", "mend"],
+                "computer": ["pc", "laptop", "desktop", "machine"],
+                "power": ["battery", "electricity", "backup"]
+            },
+            "problem_tags": [
+                "maintenance",
+                "hardware_failure",
+                "power_supply"
+            ],
+            "priority_weight": 1.2,
+            "description": "Providing, installing, maintaining, and repairing hardware. Includes the Long Back Up UPS for 18-24 hours of power.",
+            "eligibility": "Grameen Group organizations and partners",
+            "how_to_access": "On-call support through a dedicated IT professional team."
+        },
+        {
+            "name": "Network Operation",
+            "category": "Telecommunications",
+            "intent_tokens": [
+                "internet",
+                "isp",
+                "fiber",
+                "wifi",
+                "connectivity",
+                "network",
+                "intranet",
+                "data",
+                "broadband"
+            ],
+            "synonyms": {
+                "internet": ["web", "online", "wifi", "broadband"],
+                "network": ["connection", "link", "line"],
+                "isp": ["provider", "carrier"]
+            },
+            "problem_tags": [
+                "connectivity",
+                "rural_access",
+                "communication"
+            ],
+            "priority_weight": 1.3,
+            "description": "ISP services, fiber optics, internet, intranet, and advanced data network services.",
+            "eligibility": "Educational, research, social, and government agencies",
+            "how_to_access": "Services available through the Grameen Communications infrastructure."
+        },
+        {
+            "name": "Cyber Security",
+            "category": "Security",
+            "intent_tokens": [
+                "security",
+                "cyber",
+                "protection",
+                "safety",
+                "hacking",
+                "virus",
+                "malware",
+                "audit",
+                "data"
+            ],
+            "synonyms": {
+                "security": ["safety", "protection", "defense", "shield"],
+                "hacking": ["attack", "breach", "threat"],
+                "audit": ["check", "review", "inspection"]
+            },
+            "problem_tags": [
+                "security",
+                "privacy",
+                "threat_mitigation"
+            ],
+            "priority_weight": 1.5,
+            "description": "Cybersecurity services to protect digital assets and infrastructure.",
+            "eligibility": "Organizations and enterprises",
+            "how_to_access": "Contact for security assessments and defensive solutions."
+        }
+    ],
+    "contact": {
+        "phone": "+88 02 44 80 20 81",
+        "email": "gc@grameen.org",
+        "address": "Telecom Bhaban (Level - 7), 53/1 Box Nagar, Zoo Road, Mirpur, Dhaka-1216, Bangladesh"
+    },
+    "locations": [
+        "Bangladesh (426 nationwide data centers)"
+    ],
+    "keywords": [
+        "IT solutions",
+        "software",
+        "gBanker",
+        "cybersecurity",
+        "ICT training",
+        "rural development"
+    ],
+    "history": {
+        "established_year": 1997,
+        "founder": "Muhammad Yunus",
+        "legal_status": "Social Enterprise"
+    }
+}

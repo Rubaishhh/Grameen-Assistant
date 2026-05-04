@@ -1,0 +1,12 @@
+# requirements.txt — Grameen Assistant v8.2
+# Install everything with: pip install -r requirements.txt
+
+# LLM backend (local — Ollama must also be installed separately, see README)
+ollama>=0.2.0
+
+# Semantic search
+sentence-transformers>=2.7.0
+numpy>=1.24.0
+
+# Streamlit UI
+streamlit>=1.35.0

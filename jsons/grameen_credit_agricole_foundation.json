@@ -1,0 +1,145 @@
+{
+    "organization_name": "Grameen Crédit Agricole Foundation",
+    "website": "https://www.gca-foundation.org/",
+    "description": "The Grameen Crédit Agricole Foundation was created in 2008 by Crédit Agricole SA and Professor Muhammad Yunus. It contributes to the fight against poverty by promoting financial inclusion and social impact entrepreneurship, supporting microfinance institutions and rural economies globally.",
+    "services": [
+        {
+            "name": "Financing for Microfinance Institutions",
+            "category": "Financial Investment",
+            "intent_tokens": [
+                "mfi",
+                "funding",
+                "loan",
+                "investment",
+                "liquidity",
+                "capital",
+                "credit",
+                "inclusive",
+                "finance"
+            ],
+            "synonyms": {
+                "funding": ["investment", "capital", "money", "cash"],
+                "mfi": ["microfinance", "bank", "lender"],
+                "credit": ["loan", "financing", "debt"]
+            },
+            "problem_tags": [
+                "finance",
+                "liquidity",
+                "growth"
+            ],
+            "priority_weight": 1.5,
+            "description": "Provides loans and investments to microfinance institutions to offer adapted financial services to underserved populations.",
+            "eligibility": "MIFs with 2+ years existence, audited statements, and €650k+ portfolio.",
+            "how_to_access": "Apply through the Foundation's investment team; subject to social and environmental audits."
+        },
+        {
+            "name": "Technical Assistance Coordination",
+            "category": "Capacity Building",
+            "intent_tokens": [
+                "consulting",
+                "digital",
+                "transformation",
+                "support",
+                "training",
+                "strategy",
+                "modernization",
+                "it"
+            ],
+            "synonyms": {
+                "consulting": ["advice", "guidance", "advisory"],
+                "digital": ["tech", "it", "software", "online"],
+                "support": ["help", "assistance", "coordination"]
+            },
+            "problem_tags": [
+                "technology",
+                "efficiency",
+                "governance"
+            ],
+            "priority_weight": 1.3,
+            "description": "Coordinates technical assistance for MFIs, focusing on digital transformation and organizational modernization.",
+            "eligibility": "Partner microfinance institutions only.",
+            "how_to_access": "Co-construct solutions directly with the Foundation advisory board."
+        },
+        {
+            "name": "Social Impact Entrepreneurship Support",
+            "category": "Entrepreneurship",
+            "intent_tokens": [
+                "cattle", "livestock", "animal", "cow", "farm", "fattening", "purchase",
+                "social",
+                "business",
+                "impact",
+                "entrepreneur",
+                "startup",
+                "rural",
+                "venture",
+                "funding",
+                "incubator"
+            ],
+            "synonyms": {
+                "entrepreneur": ["founder", "startup", "owner"],
+                "impact": ["social", "benefit", "good"],
+                "funding": ["money", "capital", "investment"],
+                "cattle": ["cow", "animal", "livestock"]
+            },
+            "problem_tags": [
+                "agriculture", "livestock",
+                "unemployment",
+                "poverty",
+                "startup"
+            ],
+            "priority_weight": 1.4,
+            "description": "Finances and supports businesses and projects that promote inclusive finance and rural economic development.",
+            "eligibility": "Social impact businesses focused on financial inclusion.",
+            "how_to_access": "Apply through the Foundation's entrepreneurship advisory channels."
+        },
+        {
+            "name": "Climate Change Adaptation Programs",
+            "category": "Climate Finance",
+            "intent_tokens": [
+                "climate",
+                "resilience",
+                "green",
+                "finance",
+                "agriculture",
+                "farming",
+                "adaptation",
+                "disaster",
+                "eco"
+            ],
+            "synonyms": {
+                "climate": ["environment", "weather", "eco"],
+                "resilience": ["adaptation", "safety", "protection"],
+                "green": ["sustainable", "eco-friendly"]
+            },
+            "problem_tags": [
+                "environment",
+                "agriculture",
+                "risk"
+            ],
+            "priority_weight": 1.5,
+            "description": "Programs dedicated to rural agriculture to help farming communities adapt to climate change and weather volatility.",
+            "eligibility": "Rural agricultural projects in climate-vulnerable regions.",
+            "how_to_access": "Jointly launched via public and private partnership models."
+        }
+    ],
+    "contact": {
+        "phone": "+33 1 57 73 12 55",
+        "email": "contact@gca-foundation.org",
+        "address": "12 place des États-Unis, 92120 Montrouge, France"
+    },
+    "locations": [
+        "International (Africa, Asia, Europe, Central Asia)"
+    ],
+    "keywords": [
+        "microfinance",
+        "impact investing",
+        "climate finance",
+        "Muhammad Yunus",
+        "Crédit Agricole"
+    ],
+    "history": {
+        "established_year": 2008,
+        "founder": "Muhammad Yunus & Crédit Agricole",
+        "legal_status": "International NGO / Foundation"
+    }
+}

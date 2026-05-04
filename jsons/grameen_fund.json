@@ -1,0 +1,178 @@
+{
+    "organization_name": "Grameen Fund",
+    "website": "https://grameenfund.org/",
+    "description": "Grameen Fund is a not-for-profit social venture capital organization established by Professor Muhammad Yunus. It is a pioneer in venture financing in Bangladesh, providing capital to risky ventures with untested technology that are often denied credit by traditional banks.",
+    "services": [
+        {
+            "name": "Equity Financing",
+            "category": "Venture Capital",
+            "intent_tokens": [
+                "equity",
+                "shares",
+                "venture",
+                "capital",
+                "startup",
+                "seed",
+                "funding",
+                "investment",
+                "risk",
+                "technology",
+                "partnership"
+            ],
+            "synonyms": {
+                "equity": ["ownership", "stake", "shares"],
+                "funding": ["investment", "money", "capital", "cash"],
+                "venture": ["startup", "innovation", "risky_business"]
+            },
+            "problem_tags": [
+                "finance",
+                "startup",
+                "high_risk"
+            ],
+            "priority_weight": 1.5,
+            "description": "Equity participation in venture projects involving high risks or state-of-the-art technology, aiming for long-term social and financial returns.",
+            "eligibility": "Innovative projects with untested tech, local inventions, or export orientation.",
+            "how_to_access": "Submit a formal project proposal for evaluation by the Grameen Fund investment committee."
+        },
+        {
+            "name": "Long Term Lending",
+            "category": "Loan Financing",
+            "intent_tokens": [
+                "loan",
+                "credit",
+                "debt",
+                "borrow",
+                "long",
+                "term",
+                "maturity",
+                "capital",
+                "growth",
+                "industrial"
+            ],
+            "synonyms": {
+                "lending": ["loan", "credit", "finance"],
+                "term": ["maturity", "duration", "period"],
+                "borrow": ["take", "request", "finance"]
+            },
+            "problem_tags": [
+                "finance",
+                "capital_scarcity",
+                "industrial_growth"
+            ],
+            "priority_weight": 1.3,
+            "description": "Long-term loans (2 to 7 years) for venture projects meeting specific priority growth criteria.",
+            "eligibility": "Venture projects requiring significant capital for fixed assets or expansion.",
+            "how_to_access": "Apply through the Grameen Fund credit department; interest rates and collateral based on project assets."
+        },
+        {
+            "name": "Bridge Loan / Mezzanine Finance",
+            "category": "Short-term Financing",
+            "intent_tokens": [
+                "bridge",
+                "mezzanine",
+                "short",
+                "quick",
+                "cash",
+                "liquidity",
+                "emergency",
+                "interim",
+                "gap",
+                "funding"
+            ],
+            "synonyms": {
+                "bridge": ["interim", "short-term", "gap"],
+                "cash": ["money", "liquidity", "funds"],
+                "quick": ["urgent", "fast", "immediate"]
+            },
+            "problem_tags": [
+                "finance",
+                "liquidity_gap",
+                "emergency_cash"
+            ],
+            "priority_weight": 1.2,
+            "description": "Short-term bridge loans for immediate liquidity requirements or ensuring early project completion.",
+            "eligibility": "Equity-financed companies within the Grameen family or partners.",
+            "how_to_access": "Request through the Grameen Fund account manager for existing partners."
+        },
+        {
+            "name": "Small Scale Venture Financing",
+            "category": "Microfinance",
+            "intent_tokens": [
+                "rural",
+                "industry",
+                "micro",
+                "small",
+                "enterprise",
+                "cottage",
+                "business",
+                "loan",
+                "capital",
+                "startup"
+            ],
+            "synonyms": {
+                "small": ["micro", "cottage", "tiny"],
+                "enterprise": ["business", "factory", "shop", "unit"],
+                "rural": ["village", "local", "community"]
+            },
+            "problem_tags": [
+                "finance",
+                "rural_employment",
+                "entrepreneurship"
+            ],
+            "priority_weight": 1.4,
+            "description": "Financing for small and micro industries in rural areas for working capital and fixed investment.",
+            "eligibility": "Rural enterprises requiring less than BDT 3 million.",
+            "how_to_access": "Apply via the Grameen Bank branch network using established group lending protocols."
+        },
+        {
+            "name": "Management Buy Out (MBO)",
+            "category": "Management Services",
+            "intent_tokens": [
+                "takeover",
+                "buyout",
+                "mbo",
+                "restructuring",
+                "management",
+                "sick",
+                "recovery",
+                "acquisition",
+                "turnaround"
+            ],
+            "synonyms": {
+                "buyout": ["takeover", "purchase", "acquisition"],
+                "sick": ["failing", "distressed", "underperforming"],
+                "recovery": ["turnaround", "restructuring", "saving"]
+            },
+            "problem_tags": [
+                "business_failure",
+                "management_gap",
+                "restructuring"
+            ],
+            "priority_weight": 1.1,
+            "description": "Acquisition and management takeover of distressed organizations with strong market potential.",
+            "eligibility": "Organizations with good market potential but failing under current management.",
+            "how_to_access": "Engage in direct negotiations with the Grameen Fund corporate advisory team."
+        }
+    ],
+    "contact": {
+        "phone": "+880-2-44802116",
+        "email": "grameenfund@gmail.com",
+        "address": "Telecom Bhaban, 53/1 Box Nagar, Zoo Road, Mirpur-1, Dhaka-1216, Bangladesh"
+    },
+    "locations": [
+        "Bangladesh (Head Office in Dhaka, services nationwide)"
+    ],
+    "keywords": [
+        "venture capital",
+        "impact investing",
+        "social venture",
+        "equity",
+        "micro-enterprise",
+        "Muhammad Yunus"
+    ],
+    "history": {
+        "established_year": 1994,
+        "founder": "Muhammad Yunus",
+        "legal_status": "Company limited by guarantee (Not-for-profit)"
+    }
+}

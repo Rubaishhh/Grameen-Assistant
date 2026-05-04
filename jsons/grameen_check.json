@@ -1,0 +1,108 @@
+{
+  "organization_name": "Grameen Shamogree",
+  "website": "https://grameenshamogree.com/",
+  "description": "Grameen Shamogree (Bengali for 'rural products') was established by Nobel Laureate Professor Muhammad Yunus in 1996 as a nonprofit organization to rejuvenate the handloom textile industry. Under the brand 'Grameen Check', it supports weavers by providing raw materials, working capital, and access to both local and international markets.",
+  "services": [
+    {
+      "name": "Grameen Check Fabric Production",
+      "category": "Textile Manufacturing",
+      "intent_tokens": [
+        "fabric",
+        "cloth",
+        "check",
+        "cotton",
+        "handloom",
+        "weaver",
+        "weaving",
+        "textile",
+        "bulk",
+        "buy",
+        "export"
+      ],
+      "synonyms": {
+        "fabric": ["textile", "cloth", "material", "handloom"],
+        "weaver": ["maker", "artisan", "craftsman"],
+        "buy": ["order", "purchase", "source"]
+      },
+      "problem_tags": [
+        "weaver_poverty",
+        "business_supply",
+        "manufacturing"
+      ],
+      "priority_weight": 1.4,
+      "description": "Produces 100% cotton, yarn-dyed, line of checked fabrics made by rural poor handloom weavers in Bangladesh. Available in multitude of colors and patterns. AZO free and color fast.",
+      "eligibility": "International and domestic buyers including garment industries",
+      "how_to_access": "Place orders through Grameen Shamogree; custom fabric made to buyer specifications; delivery within 50-60 days."
+    },
+    {
+      "name": "Joint Venture Partnership Business",
+      "category": "Entrepreneurship",
+      "intent_tokens": [
+        "business",
+        "partner",
+        "shop",
+        "showroom",
+        "startup",
+        "investment",
+        "money",
+        "youth",
+        "commission",
+        "retail"
+      ],
+      "synonyms": {
+        "partnership": ["collaboration", "venture", "alliance"],
+        "entrepreneur": ["owner", "partner", "investor"],
+        "shop": ["store", "center", "outlet"]
+      },
+      "problem_tags": [
+        "unemployment",
+        "capital_shortage",
+        "entrepreneurship"
+      ],
+      "priority_weight": 1.2,
+      "description": "Joint venture initiative allowing young entrepreneurs to collaborate with Grameen Shamogree. Partner manages the sales center while Grameen Shamogree provides product and HR support.",
+      "eligibility": "Young entrepreneurs in Bangladesh",
+      "how_to_access": "Apply for partnership through Grameen Shamogree office."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Grameen Check Sales Center Network",
+      "description": "Operates 21 display cum sales centers for marketing garments and traditional handicrafts."
+    },
+    {
+      "name": "Scholarship Program",
+      "description": "Provides scholarships to children of affiliated weaver families."
+    },
+    {
+      "name": "Healthcare Services",
+      "description": "Provides healthcare services to various family members of affiliated weavers."
+    }
+  ],
+  "history": {
+    "established_year": 1996,
+    "founder": "Professor Muhammad Yunus",
+    "key_milestones": [
+      "January 15, 1996: Grameen Shamogree established",
+      "Exceeded 15 million yards exported to Europe and USA",
+      "Established 21 display cum sales centers"
+    ]
+  },
+  "contact": {
+    "phone": "01700-771329",
+    "email": "info@grameencheck.com",
+    "address": "53, Box Nagor (Level-4), Zoo Road, Mirpur-1, Dhaka 1216, Bangladesh"
+  },
+  "locations": [
+    "Bangladesh (Dhaka - head office)",
+    "21 display cum sales centers nationwide"
+  ],
+  "keywords": [
+    "handloom",
+    "Grameen Check",
+    "textile",
+    "social business",
+    "weavers",
+    "Muhammad Yunus"
+  ]
+}

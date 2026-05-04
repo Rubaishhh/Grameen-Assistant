@@ -1,0 +1,111 @@
+{
+  "organization_name": "Grameen Telecom",
+  "website": "http://www.grameentelecom.net.bd/",
+  "description": "Grameen Telecom is a not-for-profit company registered in 1995. It revolutionized rural connectivity by enabling 'phone ladies' to offer telecom services via microcredit. It aims to alleviate poverty through IT deployment and investments in public welfare social businesses.",
+  "services": [
+    {
+      "name": "Village Phone Program",
+      "category": "Telecommunications",
+      "intent_tokens": [
+        "phone",
+        "village",
+        "lady",
+        "rural",
+        "business",
+        "microcredit",
+        "mobile",
+        "payphone",
+        "connectivity"
+      ],
+      "synonyms": {
+        "phone": ["mobile", "cell", "handset", "call"],
+        "village": ["rural", "community", "local", "grassroots"],
+        "lady": ["woman", "entrepreneur", "worker"]
+      },
+      "problem_tags": [
+        "isolation",
+        "poverty",
+        "connectivity"
+      ],
+      "priority_weight": 1.5,
+      "description": "Enabling rural women to purchase cell phones with microloans and operate mobile businesses in their villages.",
+      "eligibility": "Rural women with access to microcredit.",
+      "how_to_access": "Apply through the Grameen Bank microcredit program."
+    },
+    {
+      "name": "Grameen Information Kiosk (GIK)",
+      "category": "Information Technology",
+      "intent_tokens": [
+        "kiosk",
+        "internet",
+        "digital",
+        "booth",
+        "information",
+        "access",
+        "rural",
+        "connectivity"
+      ],
+      "synonyms": {
+        "kiosk": ["booth", "hub", "station", "center"],
+        "internet": ["net", "web", "online", "wifi"]
+      },
+      "problem_tags": [
+        "information_gap",
+        "internet_access"
+      ],
+      "priority_weight": 1.3,
+      "description": "Digital access booths providing internet and information services in rural areas.",
+      "eligibility": "General rural communities.",
+      "how_to_access": "Available through established Grameen Telecom local network points."
+    },
+    {
+      "name": "Community Information Center (CIC)",
+      "category": "Information Technology",
+      "intent_tokens": [
+        "center",
+        "hub",
+        "internet",
+        "digital",
+        "service",
+        "connectivity",
+        "rural",
+        "it"
+      ],
+      "synonyms": {
+        "center": ["hub", "club", "point", "station"],
+        "connectivity": ["connection", "link", "online"]
+      },
+      "problem_tags": [
+        "digital_divide",
+        "high_cost"
+      ],
+      "priority_weight": 1.3,
+      "description": "Centers providing shared digital services and high-speed connectivity to rural populations.",
+      "eligibility": "Rural community members.",
+      "how_to_access": "Access through established physical centers in participating districts."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Village Phone (Polliphone) Program",
+      "description": "Pioneering model for women-led mobile phone businesses launched in 1997."
+    },
+    {
+      "name": "Grameen Telecom Scholarship Program",
+      "description": "Higher education scholarships for underprivileged, disabled, and orphan children."
+    }
+  ],
+  "contact": {
+    "phone": "+88-02-44802117",
+    "email": "info@grameentelecom.net.bd",
+    "address": "Telecom Bhaban (Level 6), 53/1, Box Nagar, Zoo Road, Mirpur-1, Dhaka-1216, Bangladesh"
+  },
+  "keywords": [
+    "village phone",
+    "microcredit",
+    "telecom",
+    "Grameen",
+    "women empowerment",
+    "Muhammad Yunus"
+  ]
+}

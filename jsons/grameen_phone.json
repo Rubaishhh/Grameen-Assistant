@@ -1,0 +1,111 @@
+{
+    "organization_name": "Grameenphone Limited",
+    "website": "https://www.grameenphone.com",
+    "description": "Grameenphone (GP) is the leading telecommunications service provider in Bangladesh and a joint venture between Telenor and Grameen Telecom. Launched in 1997, it provides nationwide 4G and 5G coverage, digital financial services (GPAY), and youth-centric connectivity solutions.",
+    "services": [
+        {
+            "name": "Mobile Voice & Data Services",
+            "category": "Telecommunications",
+            "intent_tokens": [
+                "internet",
+                "speed",
+                "4g",
+                "5g",
+                "net",
+                "data",
+                "pack",
+                "minute",
+                "call",
+                "sim",
+                "network",
+                "coverage"
+            ],
+            "synonyms": {
+                "internet": ["data", "net", "web", "wifi", "browsing"],
+                "call": ["voice", "minute", "talktime", "dial"],
+                "sim": ["connection", "number", "line"]
+            },
+            "problem_tags": [
+                "connectivity",
+                "speed",
+                "isolation"
+            ],
+            "priority_weight": 1.5,
+            "description": "Nationwide 4G and 5G network coverage providing high-speed mobile internet and voice services.",
+            "eligibility": "General public and corporate entities in Bangladesh.",
+            "how_to_access": "Purchase a SIM card from any GP Center or authorized retail point."
+        },
+        {
+            "name": "GPAY",
+            "category": "FinTech",
+            "intent_tokens": [
+                "bill",
+                "payment",
+                "recharge",
+                "top-up",
+                "ticket",
+                "train",
+                "wallet",
+                "cashless",
+                "money",
+                "pay"
+            ],
+            "synonyms": {
+                "recharge": ["top-up", "reload", "refill", "balance"],
+                "payment": ["bill", "transaction", "pay"],
+                "wallet": ["mfs", "digital-account", "gpay"]
+            },
+            "problem_tags": [
+                "banking",
+                "payment",
+                "finance"
+            ],
+            "priority_weight": 1.4,
+            "description": "A digital wallet for utility bill payments, mobile recharges, and train ticket bookings.",
+            "eligibility": "Registered Grameenphone subscribers.",
+            "how_to_access": "Dial *272# or download the MyGP/GPAY app."
+        },
+        {
+            "name": "Skitto",
+            "category": "Telecommunications",
+            "intent_tokens": [
+                "youth",
+                "student",
+                "cheap",
+                "deal",
+                "data",
+                "pack",
+                "app",
+                "digital",
+                "skitto",
+                "promo"
+            ],
+            "synonyms": {
+                "youth": ["student", "young", "gen-z"],
+                "cheap": ["affordable", "low-cost", "deal", "promo"],
+                "data": ["internet", "megabyte", "gb"]
+            },
+            "problem_tags": [
+                "cost",
+                "flexibility"
+            ],
+            "priority_weight": 1.3,
+            "description": "A digital-only sub-brand for youth, offering customizable data packs and a community-driven experience.",
+            "eligibility": "Youth and tech-savvy users.",
+            "how_to_access": "Purchase a Skitto SIM and manage all features via the Skitto mobile app."
+        }
+    ],
+    "contact": {
+        "phone": "121",
+        "email": "info@grameenphone.com",
+        "address": "GPHOUSE, Bashundhara Residential Area, Baridhara, Dhaka-1229, Bangladesh"
+    },
+    "keywords": [
+        "telecom",
+        "5G",
+        "internet",
+        "Grameen",
+        "Telenor",
+        "connectivity"
+    ]
+}
