@@ -62,7 +62,57 @@ grameen_assistant/
 | `tests.py` | 16-case test suite covering all v7 baselines and v8 bug fixes. Run with `python tests.py`. |
 
 ---
+## 🏗️ How it is built — layer by layer
 
+```
+┌─────────────────────────────────────────────────────┐
+│                     app.py                          │
+│             Streamlit chat interface                │
+│         (this is what the user sees)                │
+└───────────────────┬─────────────────────────────────┘
+                    │ every query
+                    ▼
+┌─────────────────────────────────────────────────────┐
+│                  assistant.py                       │
+│         Main router — decides what to do            │
+│   calls every module below in the right order       │
+└──┬──────────────┬──────────────┬────────────────────┘
+   │              │              │
+   ▼              ▼              ▼
+GATE 1         GATE 2         GATE 3
+rules.py      indexing.py    retrieval.py
+Fact layer    OOD check      Confidence gate
+──────────    ──────────     ───────────────
+Is this a     Is the query   Is the match
+phone/email/  about Grameen  strong enough
+founder ask?  at all?        to answer?
+Answer now.   If no→reject.  If not→clarify.
+   │
+   ▼  (passed all 3 gates)
+┌──────────────────┐   ┌──────────────────┐
+│    entity.py     │   │    intent.py     │
+│  WHO is being    │   │  WHAT do they    │
+│  asked about?    │   │  want to do?     │
+└────────┬─────────┘   └────────┬─────────┘
+         └──────────┬───────────┘
+                    ▼
+┌─────────────────────────────────────────────────────┐
+│                  retrieval.py                       │
+│     BM25 keyword search  +  embedding similarity    │
+│     merged with RRF fusion  →  reranked by CE       │
+└───────────────────┬─────────────────────────────────┘
+                    │
+          ┌─────────┴──────────┐
+          ▼                    ▼
+      rules.py            reasoning.py
+   Simple / clear        Complex / nuanced
+   Format directly       Call Llama 3.2
+   from JSON data        via Ollama
+          └─────────┬──────────┘
+                    ▼
+            Answer to user
+
+```
 ## 🚀 Setup from Scratch
 
 ### 1. Install Ollama
